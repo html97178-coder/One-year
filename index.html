@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1 Ano com Você ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px 30px;
+}
+
+header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.heart {
+  position: fixed;
+  top: -10px;
+  color: rgba(255,255,255,0.7);
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>1 Ano com Você 💖</h1>
+  <p>Cada momento ao seu lado é o meu favorito.</p>
+</header><section class="timeline">  <!-- CARD 1 -->  <div class="card">
+    <img src="img/IMG_6666.jpg" width="200" alt="Momento 1">
+    <div class="card-content">
+      <h3>Eu te amo.</h3>
+      <p>Eu te amo mais do que tudo meu girassol.</p>
+    </div>
+  </div>  <!-- CARD 2 -->  <div class="card">
+    <img src="img/IMG_6657.jpg"width="200" alt="Momento 2">
+    <div class="card-content">
+      <h3>Eu te amo.</h3>
+      <p>Eu te amo mais do que tudo minha princesa.</p>
+    </div>
+  </div>  <!-- CARD 3 -->  <div class="card">
+    <img src="img/IMG_6607.jpg" width="200" alt="Momento 3">
+    <div class="card-content">
+      <h3>Eu te amo.</h3>
+      <p>Eu te amo maus do que tudo minha vida</p>
+    </div>
+  </div>  <!-- CARD 4 -->  <div class="card">
+    <img src="img/IMG_6604.jpg" width="200" alt="Momento 4">
+    <div class="card-content">
+      <h3>Eu te amo.</h3>
+      <p>Eu te amo mais do que tudo minha lua. ❤️</p>
+    </div>
+  </div></section><footer>
+  Feito com amor para a pessoa mais importante da minha vida.
+</footer><script>
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '❤';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 5000);
+  }
+
+  setInterval(createHeart, 300);
+</script></body>
+</html>
